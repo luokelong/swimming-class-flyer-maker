@@ -6,6 +6,10 @@
 
 Design and download an eye-catching illustrative swimming lesson poster right from your browser—no graphic design software needed. **Swimming Class Flyer Maker** pairs a hand-crafted vector freestyle swimmer illustration with structured inputs for your headline, registration date, pool address, class overview, call-to-action button, and circular price badge, exporting a crisp 100% vector PDF in US Letter or A4.
 
+Visit [https://printreadytool.com/tools/swimming-class-flyer-maker](https://printreadytool.com/tools/swimming-class-flyer-maker) to try out online tool.
+
+![Swimming Class Flyer Maker](https://static.printreadytool.com/tool-preview/1798620743120-nhlydh.png)
+
 ## Key Features
 
 - **Custom Illustrative Vector Artwork** — Features a clean flat-vector freestyle swimmer centerpiece, flowing water ripples, organic corner shapes, botanical leaf sprigs, and sparkle accents rendered purely as scalable vector paths.
@@ -20,21 +24,21 @@ Design and download an eye-catching illustrative swimming lesson poster right fr
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white vector line-art swimmer, outlined shapes, and clean typography engineered for low ink usage | Everyday home printing, school backpacks, and high-volume monochrome handouts |
-| **Aqua Poolside** *(Default Preview)* | Pro | Cool off-white paper with deep slate-teal organic shapes, vibrant aqua swimsuit, water ripples, and matching circular price badge | Full-color swim school posters, pool lobby displays, and community bulletin boards |
-| **Coral Summer** | Pro | Warm ivory background with deep ocean-navy organic backdrops, bright coral swimsuit and price badge, and aqua waves | Summer swim camps, outdoor neighborhood pools, and seasonal youth lessons |
-| **Classic Navy** | Pro | Clean white background with royal navy shapes, pool-blue ripples, and a warm gold price callout | Swim academies, recreation centers, and year-round aquatic programs |
+| Theme                                 | Tier | Visual Style                                                                                                                      | Best For                                                                           |
+| ------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **Ink Saver**                         | Free | Crisp black-and-white vector line-art swimmer, outlined shapes, and clean typography engineered for low ink usage                 | Everyday home printing, school backpacks, and high-volume monochrome handouts      |
+| **Aqua Poolside** _(Default Preview)_ | Pro  | Cool off-white paper with deep slate-teal organic shapes, vibrant aqua swimsuit, water ripples, and matching circular price badge | Full-color swim school posters, pool lobby displays, and community bulletin boards |
+| **Coral Summer**                      | Pro  | Warm ivory background with deep ocean-navy organic backdrops, bright coral swimsuit and price badge, and aqua waves               | Summer swim camps, outdoor neighborhood pools, and seasonal youth lessons          |
+| **Classic Navy**                      | Pro  | Clean white background with royal navy shapes, pool-blue ripples, and a warm gold price callout                                   | Swim academies, recreation centers, and year-round aquatic programs                |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and all Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Text Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Text Margin              |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -53,21 +57,27 @@ Design and download an eye-catching illustrative swimming lesson poster right fr
 ## Frequently Asked Questions
 
 ### Why download a vector PDF instead of a regular image?
+
 Vector PDFs store every swimmer curve, botanical leaf, and letter as mathematical shapes rather than pixels, so your swimming class flyer prints razor-sharp at any resolution without blurry edges.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. The workspace opens directly on **Aqua Poolside** so you can customize and inspect every Pro theme (**Aqua Poolside**, **Coral Summer**, and **Classic Navy**) in real time. You can export for free anytime with **Ink Saver** or unlock Pro to download full-color themes.
 
 ### Can I hide the price badge or decorative leaves?
+
 Yes. Under **2. Details, Price & Artwork**, toggle **Circular Price Badge** off if you prefer to omit tuition pricing, or toggle **Decorative Leaves & Sparkles** off for a cleaner composition.
 
 ### Does the exported flyer include a watermark?
+
 Only Free-tier downloads using the free **Ink Saver** theme include a subtle centered `PrintReadyTool.com` credit along the bottom margin. Upgrading to Pro removes the credit on **Ink Saver**, and Pro themes never include a watermark.
 
 ### Will my edits stay saved if I refresh the browser?
+
 Yes. Your text, toggles, paper size, and selected theme are automatically saved locally on your device and restored next time you open the page—no account required.
 
 ### What paper works best for printing these flyers?
+
 For vibrant color themes like **Aqua Poolside**, **Coral Summer**, and **Classic Navy**, print on smooth 32–65 lb (120–176 gsm) matte presentation paper or light cardstock at **100% / Actual Size**. For **Ink Saver**, standard 24 lb office paper works great.
 
 ## Keywords
