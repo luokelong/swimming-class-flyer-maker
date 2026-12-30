@@ -1,0 +1,8 @@
+{
+  "name": "Swimming Class Flyer Maker",
+  "description": "Customize class details, pricing, illustration & print themes for printable vector swimming class flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
